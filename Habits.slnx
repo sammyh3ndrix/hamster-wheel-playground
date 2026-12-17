@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/Habits/Habits.csproj" />
+  <Project Path="tests/Habits.Tests/Habits.Tests.csproj" />
+</Solution>
